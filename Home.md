@@ -6,3 +6,8 @@ Making sure that you have load your libraries file by invoking the method "loadL
 
 **Let's start!**\
 Start from creating your first JClass object!
+
+**Attention**\
+Because DCG is generating all classes dynamically, so you can just use the class generated with reflection.\
+However, I have a solution: create an interface and write all method you will write with DCG, and create a new JClass and implement this interface, then implement all the methods in that interface.\
+Then create a new object with reflection and cast it to the interface type, and just invoke the method with the interface object directly!
