@@ -1,4 +1,4 @@
-#JExecutable
+# JExecutable
 There are many methods in JExecutable, let me introduce them!
 ## Create Variable
 It's easy to understand, to create a local variable in the executable structure like 
@@ -208,3 +208,34 @@ if (someVar == null) {
 } else if (someVar instanceof java.lang.String) {
     java.lang.System.out.println("It's string!");}
 ```
+
+## INNER CLASSES
+### JExecutable4InnerStructure
+No feature was added
+
+### JExecutable4Loop
+WIP
+
+### JExecutable4Switch
+WIP
+
+# JExecutableParametered
+WIP
+
+# JMethod
+WIP
+
+# JConstructor
+WIP
+
+# JAbstractMethod
+WIP
+
+# JNativeMethod
+WIP
+
+# JInterfaceMethod
+WIP
+
+# JInterfaceMethodDefaulted
+WIP
