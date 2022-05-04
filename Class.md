@@ -68,7 +68,7 @@ It won't add anything to the method automatically, so the real method name is "t
 Return a JMethod object
 
 In version 1.03.0, you can add abstract method and native method!\
-However if you want to add an abstract method you should make the JClass object an abstract class first. See #Create
+However if you want to add an abstract method you should make the JClass object an abstract class first. See [#Create](https://github.com/Ocean-Project/DynamicClassGenerator/wiki/Class#create)
 
 To add an abstract method:\
 JAbstractMethod abstractMethod = abstractClass.addAbstractMethod(String.class, Level.PUBLIC, "abstractMe");\
