@@ -58,7 +58,7 @@ Var.initializedArray(Class<?> | JClass | JInterface | JEnum, Var...)
 # Requirement
 WIP
 
-#Creator
+# Creator
 ## IfElseCreator
 WIP
 ## Try-Catch
@@ -72,11 +72,11 @@ WIP
 # JAnonymousClass
 WIP
 
-#JField
+# JField
 WIP
 
-#JStringVar
+# JStringVar
 WIP
 
-#JGenerator
+# JGenerator
 WIP
